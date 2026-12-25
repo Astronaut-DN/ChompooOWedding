@@ -46,11 +46,12 @@ html.locked,html.locked body{overflow:hidden}
 .e-letter{position:absolute;left:6%;right:6%;top:7%;bottom:5%;z-index:1;background:#fffdf6;border-radius:2px;display:grid;place-content:center;gap:6px;color:#6c5d51;transition:transform 1.1s .55s cubic-bezier(.2,.7,.2,1)}
 .e-letter b{font:400 clamp(44px,9vw,62px)/.9 'Rouge Script',cursive;color:#9e1c2b}
 .e-letter small{font:300 14px "Cormorant Garamond",serif;letter-spacing:.3em;margin-top:8px}
-.e-front{position:absolute;inset:0;z-index:2;border-radius:3px;background:linear-gradient(175deg,#f4efd7,#efe9cd);clip-path:polygon(0 0,50% 54%,100% 0,100% 100%,0 100%)}
+.e-front{position:absolute;inset:0;z-index:2}
+.e-front svg path.pk{fill:url(#efg);stroke:none}
 .e-front svg{position:absolute;inset:0;width:100%;height:100%}
 .e-front svg path{fill:none;stroke:rgba(140,120,70,.28);stroke-width:1;vector-effect:non-scaling-stroke}
 .e-flap{position:absolute;left:0;right:0;top:0;height:62%;z-index:3;transform-origin:top;filter:drop-shadow(0 2px 1.5px rgba(110,90,40,.22));transition:transform .7s ease,z-index 0s .35s}
-.e-flap span{position:absolute;inset:0;background:linear-gradient(180deg,#f6f2de,#f1ebd1);clip-path:polygon(0 0,100% 0,52.5% 96%,50% 100%,47.5% 96%)}
+.e-flap svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .env.open .e-flap{transform:rotateX(180deg);z-index:0}
 .env.open .e-letter{transform:translateY(-58%)}
 .e-seal{position:absolute;z-index:4;left:50%;top:61%;width:clamp(68px,19vw,84px);aspect-ratio:1;translate:-50% -50%;filter:drop-shadow(0 3px 3px rgba(70,10,15,.35));transition:opacity .35s,transform .35s}
@@ -71,8 +72,8 @@ html.locked,html.locked body{overflow:hidden}
   <button class="envelope" id="envBtn" type="button" aria-label="เปิดซองการ์ดเชิญ">
     <span class="e-back"></span>
     <span class="e-letter"><b>W &amp; N</b><small>17 . 01 . 2027</small></span>
-    <span class="e-front"><svg viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200 L146 100 M300 200 L154 100"/><path d="M0 2 L120 84 M300 2 L180 84"/></svg></span>
-    <span class="e-flap"><span></span></span>
+    <span class="e-front"><svg viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="efg" x1="0" y1="0" x2=".09" y2="1"><stop offset="0" stop-color="#f4efd7"/><stop offset="1" stop-color="#efe9cd"/></linearGradient><linearGradient id="eflg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f2de"/><stop offset="1" stop-color="#f1ebd1"/></linearGradient></defs><path class="pk" d="M0 0 L150 108 L300 0 L300 200 L0 200Z"/><path d="M0 200 L146 100 M300 200 L154 100"/><path d="M0 2 L120 84 M300 2 L180 84"/></svg></span>
+    <span class="e-flap"><svg viewBox="0 0 300 124" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H300 L157.5 119 L150 124 L142.5 119Z" fill="url(#eflg)"/></svg></span>
     <span class="e-seal"><svg viewBox="0 0 100 100" aria-hidden="true">
 <defs><radialGradient id="wax" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#c63a47"/><stop offset=".5" stop-color="#9e1c2b"/><stop offset="1" stop-color="#6b0e1a"/></radialGradient>
 <radialGradient id="wax2" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#b02736"/><stop offset="1" stop-color="#7d1220"/></radialGradient>
@@ -445,7 +446,8 @@ textarea{min-height:100px;resize:vertical}
 .qrbox .heart[hidden]{display:none}
 .qrbox .heart svg{width:22px;height:22px;fill:#e48a92}
 .sample{position:absolute;top:-15px;right:-22px;rotate:12deg;background:#ffcfd0;color:#9e1c2b;font:500 12px Trirong,serif;padding:2px 12px;border-radius:99px;box-shadow:0 2px 6px rgba(158,28,43,.15)}
-.g-front{position:absolute;inset:0;z-index:2;border-radius:4px;background:linear-gradient(175deg,#f4efd7,#efe9cd);clip-path:polygon(0 16%,50% 60%,100% 16%,100% 100%,0 100%)}
+.g-front{position:absolute;inset:0;z-index:2}
+.g-front svg path.pk{fill:url(#gfg);stroke:none}
 .g-front svg{position:absolute;inset:0;width:100%;height:100%}
 .g-front svg path{fill:none;stroke:rgba(140,120,70,.28);stroke-width:1;vector-effect:non-scaling-stroke}
 .g-seal{position:absolute;z-index:3;left:50%;top:60%;width:54px;height:54px;translate:-50% -50%;filter:drop-shadow(0 3px 3px rgba(70,10,15,.3))}
@@ -476,7 +478,7 @@ textarea{min-height:100px;resize:vertical}
         <p class="sm">scan with love</p>
         <div class="qrbox"><img id="gQr" src="img/gift-qr.png" alt="QR code สำหรับร่วมแสดงความยินดีกับบ่าวสาว" loading="lazy" decoding="async"><span class="heart" id="gHeart" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></span><span class="sample" id="gSample">ตัวอย่าง</span></div>
       </div>
-      <span class="g-front"><svg viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200 L140 112 M300 200 L160 112"/></svg></span>
+      <span class="g-front"><svg viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="gfg" x1="0" y1="0" x2=".09" y2="1"><stop offset="0" stop-color="#f4efd7"/><stop offset="1" stop-color="#efe9cd"/></linearGradient></defs><path class="pk" d="M0 32 L150 120 L300 32 L300 200 L0 200Z"/><path d="M0 200 L140 112 M300 200 L160 112"/></svg></span>
       <svg class="g-seal" viewBox="0 0 100 100" aria-hidden="true"><use href="#gseal"/></svg>
       <p class="g-note">thank you</p>
     </div>
