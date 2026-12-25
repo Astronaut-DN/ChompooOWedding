@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wipawee & Narathip</title>
+<meta name="claude:search" content="เว็บไซต์งานแต่งงานโทนครีมเบจ พร้อมเรื่องราวความรัก กำหนดการพิธี การแต่งกาย สถานที่ แบบฟอร์มตอบรับคำเชิญ (RSVP) กล่องคำอวยพร และแกลเลอรี่ภาพพรีเวดดิ้ง ตัวอักษรเซอริฟบาง ลายเส้นใบไม้ ภาพโทนอบอุ่น คล้ายการ์ดเชิญออนไลน์หรือเว็บไซต์งานวิวาห์">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Trirong:wght@200;300;400;500&family=Allura&family=Rouge+Script&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f1e9de,#211c17);--paper:light-dark(#f8f2e9,#2a241e);--ink:light-dark(#5e5046,#e9dece);--head:light-dark(#6c5d51,#eadcc8);--mute:light-dark(#998a7c,#a99a87);--olive:light-dark(#7b7a5e,#b3b293);--line:light-dark(#dfd2c1,#3c342c);--soft:light-dark(#e9dfd1,#332c25)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.75 Trirong,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Trirong,Georgia,serif;font-weight:300;line-height:1.1;margin:0;color:var(--head)}
+h2{font-size:clamp(34px,5vw,50px);text-transform:uppercase;letter-spacing:.08em}
+.num{font-family:"Cormorant Garamond",serif;font-size:26px;color:var(--head);margin:0 0 2px}
+.sub{font-family:Trirong,serif;color:var(--ink);margin:10px 0 0;font-size:16px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.sec{padding:clamp(70px,10vw,120px) 0;position:relative}
+.script{font-family:Allura,cursive;font-weight:400}
+.cap{font-family:"Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.16em;font-size:14px}
+img{display:block;max-width:100%}
+
+.sprig{position:absolute;width:90px;height:180px;stroke:var(--mute);fill:none;stroke-width:1;opacity:.55;pointer-events:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 26px;border-radius:99px;border:1px solid var(--olive);background:var(--olive);color:var(--paper);text-decoration:none;font:500 13px "Cormorant Garamond",serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--head);border-color:var(--line)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--olive);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+html.locked,html.locked body{overflow:hidden}
+.env{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at 50% 45%,#f3ece1,#e4d8c6);display:grid;place-content:center;justify-items:center;gap:26px;padding:20px;text-align:center;transition:opacity .9s ease,visibility .9s}
+.env.gone{opacity:0;visibility:hidden}
+.env-to{font:300 italic clamp(22px,4vw,30px) "Cormorant Garamond",serif;color:#6c5d51;margin:0}
+.env-to small{display:block;font:300 14px Trirong,serif;font-style:normal;color:#998a7c;margin-top:6px}
+.envelope{position:relative;width:min(84vw,440px);aspect-ratio:3/2;border:0;padding:0;background:none;cursor:pointer;animation:float 3.2s ease-in-out infinite}
+.env.open .envelope{animation:none}
+@keyframes float{50%{transform:translateY(-8px)}}
+.e-back{position:absolute;inset:0;background:linear-gradient(180deg,#e9e2c4,#e3dbbb);border-radius:3px;box-shadow:0 22px 44px rgba(80,60,30,.22),0 2px 6px rgba(80,60,30,.12)}
+.e-letter{position:absolute;left:6%;right:6%;top:7%;bottom:5%;z-index:1;background:#fffdf6;border-radius:2px;display:grid;place-content:center;gap:6px;color:#6c5d51;transition:transform 1.1s .55s cubic-bezier(.2,.7,.2,1)}
+.e-letter b{font:400 clamp(44px,9vw,62px)/.9 'Rouge Script',cursive;color:#9e1c2b}
+.e-letter small{font:300 14px "Cormorant Garamond",serif;letter-spacing:.3em;margin-top:8px}
+.e-front{position:absolute;inset:0;z-index:2;border-radius:3px;background:linear-gradient(175deg,#f4efd7,#efe9cd);clip-path:polygon(0 0,50% 54%,100% 0,100% 100%,0 100%)}
+.e-front svg{position:absolute;inset:0;width:100%;height:100%}
+.e-front svg path{fill:none;stroke:rgba(140,120,70,.28);stroke-width:1;vector-effect:non-scaling-stroke}
+.e-flap{position:absolute;left:0;right:0;top:0;height:62%;z-index:3;transform-origin:top;filter:drop-shadow(0 2px 1.5px rgba(110,90,40,.22));transition:transform .7s ease,z-index 0s .35s}
+.e-flap span{position:absolute;inset:0;background:linear-gradient(180deg,#f6f2de,#f1ebd1);clip-path:polygon(0 0,100% 0,52.5% 96%,50% 100%,47.5% 96%)}
+.env.open .e-flap{transform:rotateX(180deg);z-index:0}
+.env.open .e-letter{transform:translateY(-58%)}
+.e-seal{position:absolute;z-index:4;left:50%;top:61%;width:clamp(68px,19vw,84px);aspect-ratio:1;translate:-50% -50%;filter:drop-shadow(0 3px 3px rgba(70,10,15,.35));transition:opacity .35s,transform .35s}
+.e-seal svg{display:block;width:100%;height:100%}
+.env.open .e-seal{opacity:0;transform:scale(.5)}
+.env-hint{font-size:14px;color:#998a7c;margin:0;letter-spacing:.04em}
+.env.open .env-hint,.env.open .env-to{opacity:0;transition:opacity .4s}
+.anim .rv{opacity:0;translate:0 26px;transition:opacity .9s ease,translate .9s cubic-bezier(.2,.7,.2,1)}
+.anim .rv.shown{opacity:1;translate:0 0}
+.music{position:fixed;right:16px;bottom:16px;z-index:35;width:48px;height:48px;border-radius:99px;border:1px solid var(--line);background:var(--paper);color:var(--head);display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 14px rgba(80,60,40,.15)}
+.music[hidden]{display:none}
+.music svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round}
+.music.on svg{animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<div class="env" id="env">
+  <p class="env-to">Wipawee &amp; Narathip<small>ถึง แขกผู้มีเกียรติ</small></p>
+  <button class="envelope" id="envBtn" type="button" aria-label="เปิดซองการ์ดเชิญ">
+    <span class="e-back"></span>
+    <span class="e-letter"><b>W &amp; N</b><small>17 . 01 . 2027</small></span>
+    <span class="e-front"><svg viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200 L146 100 M300 200 L154 100"/><path d="M0 2 L120 84 M300 2 L180 84"/></svg></span>
+    <span class="e-flap"><span></span></span>
+    <span class="e-seal"><svg viewBox="0 0 100 100" aria-hidden="true">
+<defs><radialGradient id="wax" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#c63a47"/><stop offset=".5" stop-color="#9e1c2b"/><stop offset="1" stop-color="#6b0e1a"/></radialGradient>
+<radialGradient id="wax2" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#b02736"/><stop offset="1" stop-color="#7d1220"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e3a3"/><stop offset=".45" stop-color="#cfa650"/><stop offset=".75" stop-color="#f0d688"/><stop offset="1" stop-color="#b8903f"/></linearGradient></defs>
+<path d="M97.8 46.9 Q98.3 50.0 97.4 53.1 Q96.6 56.1 95.9 59.1 Q95.3 62.1 94.1 65.0 Q92.9 67.8 91.8 70.7 Q90.8 73.5 88.0 75.3 Q85.2 77.0 82.3 78.2 Q79.5 79.5 78.0 82.0 Q76.6 84.6 74.7 87.1 Q72.8 89.5 70.5 91.7 Q68.1 93.8 65.0 94.1 Q61.9 94.5 59.0 95.2 Q56.1 96.0 53.0 97.1 Q50.0 98.3 46.8 98.1 Q43.7 97.9 41.1 95.2 Q38.6 92.5 36.2 90.7 Q33.9 89.0 30.9 88.6 Q28.0 88.2 24.8 87.6 Q21.6 87.1 19.4 84.9 Q17.3 82.7 15.5 80.3 Q13.7 77.8 11.0 76.0 Q8.2 74.1 6.8 71.3 Q5.3 68.5 4.0 65.6 Q2.8 62.7 4.2 59.2 Q5.7 55.8 6.5 52.9 Q7.3 50.0 7.0 47.1 Q6.7 44.3 6.6 41.3 Q6.5 38.3 7.3 35.5 Q8.1 32.6 9.8 30.2 Q11.5 27.8 11.9 24.4 Q12.2 21.0 13.5 17.9 Q14.8 14.8 17.7 13.3 Q20.7 11.8 23.9 11.1 Q27.2 10.5 30.2 10.1 Q33.3 9.6 35.9 8.4 Q38.5 7.1 41.4 6.6 Q44.2 6.0 47.1 6.0 Q50.0 6.1 52.9 6.2 Q55.8 6.3 59.0 5.5 Q62.2 4.6 65.5 4.5 Q68.9 4.3 71.5 6.3 Q74.0 8.4 75.9 11.0 Q77.8 13.7 80.3 15.5 Q82.8 17.2 84.8 19.5 Q86.9 21.7 87.6 24.8 Q88.2 27.9 89.0 30.7 Q89.7 33.6 91.0 36.1 Q92.3 38.7 94.8 41.2 Q97.2 43.8 97.8 46.9Z" fill="url(#wax)"/>
+<path d="M97.8 46.9 Q98.3 50.0 97.4 53.1 Q96.6 56.1 95.9 59.1 Q95.3 62.1 94.1 65.0 Q92.9 67.8 91.8 70.7 Q90.8 73.5 88.0 75.3 Q85.2 77.0 82.3 78.2 Q79.5 79.5 78.0 82.0 Q76.6 84.6 74.7 87.1 Q72.8 89.5 70.5 91.7 Q68.1 93.8 65.0 94.1 Q61.9 94.5 59.0 95.2 Q56.1 96.0 53.0 97.1 Q50.0 98.3 46.8 98.1 Q43.7 97.9 41.1 95.2 Q38.6 92.5 36.2 90.7 Q33.9 89.0 30.9 88.6 Q28.0 88.2 24.8 87.6 Q21.6 87.1 19.4 84.9 Q17.3 82.7 15.5 80.3 Q13.7 77.8 11.0 76.0 Q8.2 74.1 6.8 71.3 Q5.3 68.5 4.0 65.6 Q2.8 62.7 4.2 59.2 Q5.7 55.8 6.5 52.9 Q7.3 50.0 7.0 47.1 Q6.7 44.3 6.6 41.3 Q6.5 38.3 7.3 35.5 Q8.1 32.6 9.8 30.2 Q11.5 27.8 11.9 24.4 Q12.2 21.0 13.5 17.9 Q14.8 14.8 17.7 13.3 Q20.7 11.8 23.9 11.1 Q27.2 10.5 30.2 10.1 Q33.3 9.6 35.9 8.4 Q38.5 7.1 41.4 6.6 Q44.2 6.0 47.1 6.0 Q50.0 6.1 52.9 6.2 Q55.8 6.3 59.0 5.5 Q62.2 4.6 65.5 4.5 Q68.9 4.3 71.5 6.3 Q74.0 8.4 75.9 11.0 Q77.8 13.7 80.3 15.5 Q82.8 17.2 84.8 19.5 Q86.9 21.7 87.6 24.8 Q88.2 27.9 89.0 30.7 Q89.7 33.6 91.0 36.1 Q92.3 38.7 94.8 41.2 Q97.2 43.8 97.8 46.9Z" fill="none" stroke="rgba(255,255,255,.18)" stroke-width=".8" transform="translate(-.6 -.6)"/>
+<circle cx="50" cy="50" r="36.5" fill="url(#wax2)" stroke="#5e0b16" stroke-opacity=".55" stroke-width="1.4"/>
+<circle cx="50" cy="50" r="35" fill="none" stroke="rgba(255,255,255,.16)" stroke-width=".8"/>
+<g fill="none" stroke="url(#gold)" stroke-width=".9" stroke-linecap="round"><path d="M40.8 77.3 L35.8 74.7 L31.5 71.1 L27.9 66.6 L25.2 61.5 L23.6 55.9 L23.0 50.0 L23.6 44.1 L25.2 38.5 L27.9 33.4 L31.5 28.9 L35.8 25.3 L40.8 22.7"/><path d="M59.2 22.7 L64.2 25.3 L68.5 28.9 L72.1 33.4 L74.8 38.5 L76.4 44.1 L77.0 50.0 L76.4 55.9 L74.8 61.5 L72.1 66.6 L68.5 71.1 L64.2 74.7 L59.2 77.3"/></g>
+<g fill="url(#gold)"><ellipse cx="35.8" cy="77.3" rx="2.6" ry="1.05" transform="rotate(172 35.8 77.3)"/><ellipse cx="33.5" cy="75.9" rx="2.6" ry="1.05" transform="rotate(252 33.5 75.9)"/><ellipse cx="26.8" cy="69.0" rx="2.6" ry="1.05" transform="rotate(195 26.8 69.0)"/><ellipse cx="25.3" cy="66.8" rx="2.6" ry="1.05" transform="rotate(275 25.3 66.8)"/><ellipse cx="21.7" cy="57.6" rx="2.6" ry="1.05" transform="rotate(218 21.7 57.6)"/><ellipse cx="21.1" cy="55.0" rx="2.6" ry="1.05" transform="rotate(298 21.1 55.0)"/><ellipse cx="21.1" cy="45.0" rx="2.6" ry="1.05" transform="rotate(242 21.1 45.0)"/><ellipse cx="21.7" cy="42.4" rx="2.6" ry="1.05" transform="rotate(322 21.7 42.4)"/><ellipse cx="25.3" cy="33.2" rx="2.6" ry="1.05" transform="rotate(265 25.3 33.2)"/><ellipse cx="26.8" cy="31.0" rx="2.6" ry="1.05" transform="rotate(345 26.8 31.0)"/><ellipse cx="33.5" cy="24.1" rx="2.6" ry="1.05" transform="rotate(288 33.5 24.1)"/><ellipse cx="35.8" cy="22.7" rx="2.6" ry="1.05" transform="rotate(368 35.8 22.7)"/><ellipse cx="64.2" cy="22.7" rx="2.6" ry="1.05" transform="rotate(-8 64.2 22.7)"/><ellipse cx="66.5" cy="24.1" rx="2.6" ry="1.05" transform="rotate(72 66.5 24.1)"/><ellipse cx="73.2" cy="31.0" rx="2.6" ry="1.05" transform="rotate(15 73.2 31.0)"/><ellipse cx="74.7" cy="33.2" rx="2.6" ry="1.05" transform="rotate(95 74.7 33.2)"/><ellipse cx="78.3" cy="42.4" rx="2.6" ry="1.05" transform="rotate(38 78.3 42.4)"/><ellipse cx="78.9" cy="45.0" rx="2.6" ry="1.05" transform="rotate(118 78.9 45.0)"/><ellipse cx="78.9" cy="55.0" rx="2.6" ry="1.05" transform="rotate(62 78.9 55.0)"/><ellipse cx="78.3" cy="57.6" rx="2.6" ry="1.05" transform="rotate(142 78.3 57.6)"/><ellipse cx="74.7" cy="66.8" rx="2.6" ry="1.05" transform="rotate(85 74.7 66.8)"/><ellipse cx="73.2" cy="69.0" rx="2.6" ry="1.05" transform="rotate(165 73.2 69.0)"/><ellipse cx="66.5" cy="75.9" rx="2.6" ry="1.05" transform="rotate(108 66.5 75.9)"/><ellipse cx="64.2" cy="77.3" rx="2.6" ry="1.05" transform="rotate(188 64.2 77.3)"/></g>
+<g font-family="'Rouge Script',cursive" font-size="47" text-anchor="middle">
+<text x="43.6" y="63.6" fill="#4a0710" opacity=".55">W</text><text x="60.6" y="65.6" fill="#4a0710" opacity=".55">N</text>
+<text x="43" y="63" fill="url(#gold)">W</text><text x="60" y="65" fill="url(#gold)">N</text></g>
+<ellipse cx="38" cy="30" rx="12" ry="5" fill="rgba(255,255,255,.13)" transform="rotate(-30 38 30)"/>
+</svg></span>
+  </button>
+  <p class="env-hint">แตะที่ซองเพื่อเปิดการ์ดเชิญ</p>
+</div>
+<audio id="bgm" src="music.mp3" loop preload="none"></audio>
+<button class="music" id="musicBtn" type="button" aria-label="หยุดเพลง" hidden><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></button>
+<script>document.documentElement.classList.add('locked');try{history.scrollRestoration='manual'}catch(e){}</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs><radialGradient id="gwax" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#c63a47"/><stop offset=".5" stop-color="#9e1c2b"/><stop offset="1" stop-color="#6b0e1a"/></radialGradient>
+<radialGradient id="gwax2" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#b02736"/><stop offset="1" stop-color="#7d1220"/></radialGradient>
+<linearGradient id="ggold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e3a3"/><stop offset=".45" stop-color="#cfa650"/><stop offset=".75" stop-color="#f0d688"/><stop offset="1" stop-color="#b8903f"/></linearGradient></defs>
+<symbol id="gseal" viewBox="0 0 100 100">
+<path d="M97.8 46.9 Q98.3 50.0 97.4 53.1 Q96.6 56.1 95.9 59.1 Q95.3 62.1 94.1 65.0 Q92.9 67.8 91.8 70.7 Q90.8 73.5 88.0 75.3 Q85.2 77.0 82.3 78.2 Q79.5 79.5 78.0 82.0 Q76.6 84.6 74.7 87.1 Q72.8 89.5 70.5 91.7 Q68.1 93.8 65.0 94.1 Q61.9 94.5 59.0 95.2 Q56.1 96.0 53.0 97.1 Q50.0 98.3 46.8 98.1 Q43.7 97.9 41.1 95.2 Q38.6 92.5 36.2 90.7 Q33.9 89.0 30.9 88.6 Q28.0 88.2 24.8 87.6 Q21.6 87.1 19.4 84.9 Q17.3 82.7 15.5 80.3 Q13.7 77.8 11.0 76.0 Q8.2 74.1 6.8 71.3 Q5.3 68.5 4.0 65.6 Q2.8 62.7 4.2 59.2 Q5.7 55.8 6.5 52.9 Q7.3 50.0 7.0 47.1 Q6.7 44.3 6.6 41.3 Q6.5 38.3 7.3 35.5 Q8.1 32.6 9.8 30.2 Q11.5 27.8 11.9 24.4 Q12.2 21.0 13.5 17.9 Q14.8 14.8 17.7 13.3 Q20.7 11.8 23.9 11.1 Q27.2 10.5 30.2 10.1 Q33.3 9.6 35.9 8.4 Q38.5 7.1 41.4 6.6 Q44.2 6.0 47.1 6.0 Q50.0 6.1 52.9 6.2 Q55.8 6.3 59.0 5.5 Q62.2 4.6 65.5 4.5 Q68.9 4.3 71.5 6.3 Q74.0 8.4 75.9 11.0 Q77.8 13.7 80.3 15.5 Q82.8 17.2 84.8 19.5 Q86.9 21.7 87.6 24.8 Q88.2 27.9 89.0 30.7 Q89.7 33.6 91.0 36.1 Q92.3 38.7 94.8 41.2 Q97.2 43.8 97.8 46.9Z" fill="url(#gwax)"/>
+<circle cx="50" cy="50" r="36.5" fill="url(#gwax2)" stroke="#5e0b16" stroke-opacity=".55" stroke-width="1.4"/>
+<circle cx="50" cy="50" r="35" fill="none" stroke="rgba(255,255,255,.16)" stroke-width=".8"/>
+<g fill="none" stroke="url(#ggold)" stroke-width=".9" stroke-linecap="round"><path d="M40.8 77.3 L35.8 74.7 L31.5 71.1 L27.9 66.6 L25.2 61.5 L23.6 55.9 L23.0 50.0 L23.6 44.1 L25.2 38.5 L27.9 33.4 L31.5 28.9 L35.8 25.3 L40.8 22.7"/><path d="M59.2 22.7 L64.2 25.3 L68.5 28.9 L72.1 33.4 L74.8 38.5 L76.4 44.1 L77.0 50.0 L76.4 55.9 L74.8 61.5 L72.1 66.6 L68.5 71.1 L64.2 74.7 L59.2 77.3"/></g>
+<g fill="url(#ggold)"><ellipse cx="35.8" cy="77.3" rx="2.6" ry="1.05" transform="rotate(172 35.8 77.3)"/><ellipse cx="33.5" cy="75.9" rx="2.6" ry="1.05" transform="rotate(252 33.5 75.9)"/><ellipse cx="26.8" cy="69.0" rx="2.6" ry="1.05" transform="rotate(195 26.8 69.0)"/><ellipse cx="25.3" cy="66.8" rx="2.6" ry="1.05" transform="rotate(275 25.3 66.8)"/><ellipse cx="21.7" cy="57.6" rx="2.6" ry="1.05" transform="rotate(218 21.7 57.6)"/><ellipse cx="21.1" cy="55.0" rx="2.6" ry="1.05" transform="rotate(298 21.1 55.0)"/><ellipse cx="21.1" cy="45.0" rx="2.6" ry="1.05" transform="rotate(242 21.1 45.0)"/><ellipse cx="21.7" cy="42.4" rx="2.6" ry="1.05" transform="rotate(322 21.7 42.4)"/><ellipse cx="25.3" cy="33.2" rx="2.6" ry="1.05" transform="rotate(265 25.3 33.2)"/><ellipse cx="26.8" cy="31.0" rx="2.6" ry="1.05" transform="rotate(345 26.8 31.0)"/><ellipse cx="33.5" cy="24.1" rx="2.6" ry="1.05" transform="rotate(288 33.5 24.1)"/><ellipse cx="35.8" cy="22.7" rx="2.6" ry="1.05" transform="rotate(368 35.8 22.7)"/><ellipse cx="64.2" cy="22.7" rx="2.6" ry="1.05" transform="rotate(-8 64.2 22.7)"/><ellipse cx="66.5" cy="24.1" rx="2.6" ry="1.05" transform="rotate(72 66.5 24.1)"/><ellipse cx="73.2" cy="31.0" rx="2.6" ry="1.05" transform="rotate(15 73.2 31.0)"/><ellipse cx="74.7" cy="33.2" rx="2.6" ry="1.05" transform="rotate(95 74.7 33.2)"/><ellipse cx="78.3" cy="42.4" rx="2.6" ry="1.05" transform="rotate(38 78.3 42.4)"/><ellipse cx="78.9" cy="45.0" rx="2.6" ry="1.05" transform="rotate(118 78.9 45.0)"/><ellipse cx="78.9" cy="55.0" rx="2.6" ry="1.05" transform="rotate(62 78.9 55.0)"/><ellipse cx="78.3" cy="57.6" rx="2.6" ry="1.05" transform="rotate(142 78.3 57.6)"/><ellipse cx="74.7" cy="66.8" rx="2.6" ry="1.05" transform="rotate(85 74.7 66.8)"/><ellipse cx="73.2" cy="69.0" rx="2.6" ry="1.05" transform="rotate(165 73.2 69.0)"/><ellipse cx="66.5" cy="75.9" rx="2.6" ry="1.05" transform="rotate(108 66.5 75.9)"/><ellipse cx="64.2" cy="77.3" rx="2.6" ry="1.05" transform="rotate(188 64.2 77.3)"/></g>
+<g font-family="'Rouge Script',cursive" font-size="47" text-anchor="middle">
+<text x="43.6" y="63.6" fill="#4a0710" opacity=".55">W</text><text x="60.6" y="65.6" fill="#4a0710" opacity=".55">N</text>
+<text x="43" y="63" fill="url(#ggold)">W</text><text x="60" y="65" fill="url(#ggold)">N</text></g>
+<ellipse cx="38" cy="30" rx="12" ry="5" fill="rgba(255,255,255,.13)" transform="rotate(-30 38 30)"/>
+</symbol>
+<symbol id="daisy" viewBox="0 0 40 40"><g fill="#fff" stroke="#c9b9a6" stroke-width=".8"><ellipse cx="20" cy="9" rx="4" ry="8"/><ellipse cx="20" cy="9" rx="4" ry="8" transform="rotate(45 20 20)"/><ellipse cx="20" cy="9" rx="4" ry="8" transform="rotate(90 20 20)"/><ellipse cx="20" cy="9" rx="4" ry="8" transform="rotate(135 20 20)"/><ellipse cx="20" cy="9" rx="4" ry="8" transform="rotate(180 20 20)"/><ellipse cx="20" cy="9" rx="4" ry="8" transform="rotate(225 20 20)"/><ellipse cx="20" cy="9" rx="4" ry="8" transform="rotate(270 20 20)"/><ellipse cx="20" cy="9" rx="4" ry="8" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="5" fill="#f2c94c"/></symbol>
+  <symbol id="sprig" viewBox="0 0 90 180"><path d="M46 178C44 140 50 96 40 50 36 32 42 14 52 2"/><path d="M45 150c-16-4-26-16-28-30 14 2 25 13 28 30zM46 124c14-6 22-18 22-32-12 4-20 16-22 32zM43 98c-15-3-24-14-26-27 13 1 23 11 26 27zM42 72c12-6 19-17 19-29-11 4-18 14-19 29zM40 46c-11-4-17-13-18-23 10 1 17 9 18 23z"/><circle cx="58" cy="8" r="4"/></symbol>
+</svg>
+
+<style>
+nav{position:fixed;top:0;left:0;right:0;z-index:30;transition:background .3s}
+nav.solid{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:60px;max-width:1240px}
+nav .links{display:flex;gap:26px;margin-right:auto}
+nav a{color:#fff;text-decoration:none;font:400 13px "Cormorant Garamond",serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 0;border-bottom:1px solid transparent}
+nav a:hover{border-color:currentColor}
+nav.solid a,nav.solid .burger{color:var(--head)}
+.burger{margin-left:auto;width:44px;height:44px;border:0;background:none;color:#fff;cursor:pointer;display:none}
+.burger svg{width:24px;height:24px;stroke:currentColor;stroke-width:1.3}
+.menu{position:fixed;inset:0;z-index:40;background:var(--bg);display:grid;place-content:center;gap:18px;text-align:center}
+.menu[hidden]{display:none}
+.menu a{color:var(--head);font-size:20px;text-decoration:none;font-family:"Cormorant Garamond",serif;letter-spacing:.16em;text-transform:uppercase;padding:6px}
+.menu button{position:absolute;top:10px;right:14px;width:48px;height:48px;border:0;background:none;font-size:26px;color:var(--head);cursor:pointer}
+@media(max-width:760px){nav .links{display:none}.burger{display:grid;place-items:center}}
+</style>
+<nav id="nav"><div class="wrap">
+  <div class="links"><a href="#top">Home</a><a href="#story">Our story</a><a href="#wedding">Wedding</a><a href="#details">Details</a><a href="#rsvp">RSVP</a><a href="#gift">Gift</a><a href="#gallery">Gallery</a></div>
+  <button class="burger" id="burger" aria-label="เปิดเมนู"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+</div></nav>
+<div class="menu" id="menu" hidden><button id="menuX" aria-label="ปิดเมนู">✕</button><a href="#top">Home</a><a href="#story">Our story</a><a href="#wedding">Wedding</a><a href="#details">Details</a><a href="#rsvp">RSVP</a><a href="#gift">Gift</a><a href="#gallery">Gallery</a></div>
+
+<style>
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;color:#fff;background:#6d5a48}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%}
+.hero img{scale:1.05;transition:scale 14s cubic-bezier(.15,.6,.25,1)}.hero.go img{scale:1}
+@media (prefers-reduced-motion:reduce){.hero img{scale:1}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(52,38,26,.62),rgba(52,38,26,.15) 55%,rgba(52,38,26,0)),linear-gradient(0deg,rgba(40,28,18,.45),transparent 35%)}
+.hero .in{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(24px,7vw,110px);max-width:640px;text-align:center}
+.hero h1{color:#fff;font-size:clamp(60px,8vw,104px);line-height:.98;font-weight:300}
+.hero h1 i{display:block;font-size:.7em;font-style:italic}
+.hero .cap{margin:24px 0 6px;font-size:15px}
+.hero .d{font:300 20px "Cormorant Garamond",serif;letter-spacing:.3em}
+.hero .th{font-family:Trirong,serif;font-size:15px;opacity:.9;margin-top:6px}
+.scroll{position:absolute;z-index:1;white-space:nowrap;bottom:26px;left:50%;transform:translateX(-50%);text-align:center;color:#fff;text-decoration:none;font-size:12px}
+.scroll svg{width:16px;height:16px;stroke:#fff;fill:none;display:block;margin:6px auto 0;animation:bob 2s infinite}
+@keyframes bob{50%{transform:translateY(5px)}}
+@media(min-width:761px){.hero .in{max-width:min(640px,38vw);padding:0 clamp(8px,2vw,40px) 0 clamp(16px,3vw,64px)}.hero h1{font-size:clamp(46px,5.6vw,104px)}}
+@media(min-width:761px) and (min-aspect-ratio:5/4){.hero img{height:auto;bottom:auto;top:0;transform:translateY(-35%)}}
+@media(max-width:760px){.hero img{object-position:62% 60%}.hero::after{background:linear-gradient(180deg,rgba(52,38,26,.55),rgba(52,38,26,.05) 50%,rgba(40,28,18,.45))}.hero .in{justify-content:flex-start;padding-top:18vh;max-width:none;margin:0 auto}}
+</style>
+<header class="hero" id="top">
+  <img class="warm" src="img/9h2l.webp" alt="วิภาวีและนราธิปเต้นรำกลางทุ่งหญ้ายามเย็น" fetchpriority="high">
+  <div class="in">
+    <h1>Wipawee <i>&amp;</i> Narathip</h1>
+    <p class="cap">We're getting married</p>
+    <p class="d">17 01 2027</p>
+    <p class="th">วิภาวี (ชมพู่) &nbsp;·&nbsp; นราธิป (โอ)</p>
+  </div>
+  <a class="scroll cap" href="#story">Scroll to discover<svg viewBox="0 0 16 16"><path d="M8 2v11M3 8l5 5 5-5"/></svg></a>
+</header>
+
+<style>
+.invite{text-align:center;background:var(--paper);border-bottom:1px solid var(--line)}
+.invite .wrap{max-width:940px}
+.mono2{font:300 clamp(70px,11vw,104px)/.8 "Cormorant Garamond",serif;color:var(--olive);margin:0 0 clamp(56px,7vw,72px);letter-spacing:-.06em}
+.mono2 span{position:relative;top:.32em}
+.hosts{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:20px;align-items:center;font-family:Trirong,serif;font-size:16px;line-height:2}
+.hosts p{margin:0}.hosts .l{text-align:right}.hosts .r{text-align:left}
+.hosts .and{color:var(--mute)}
+.inv-t{font-family:Trirong,serif;font-size:clamp(17px,2vw,20px);color:var(--head);margin:36px 0 22px}
+.pair{display:flex;justify-content:center;align-items:center;gap:clamp(14px,4vw,44px)}
+.pair div{display:grid}
+.pair b{font:200 clamp(38px,6.4vw,62px)/1.3 Trirong,serif;letter-spacing:.07em;color:var(--head)}
+.pair small{font-family:Trirong,serif;font-size:19px}
+.pair svg{width:clamp(44px,6vw,62px);height:auto;stroke:#a98266;fill:none;stroke-width:1.4}
+.inv-d{font-family:Trirong,serif;font-size:21px;letter-spacing:.32em;color:var(--head);margin:28px 0 6px}
+.sorry{color:var(--mute);font-size:14px;margin:0}
+@media(max-width:640px){.invite .wrap{padding:0 10px}.hosts{grid-template-columns:auto auto auto;justify-content:center;gap:0 clamp(6px,2.2vw,14px);font-size:clamp(8.5px,2.55vw,15px);line-height:1.9;white-space:nowrap}}
+</style>
+<style>
+.cd{display:flex;justify-content:center;gap:clamp(16px,5vw,40px);margin:24px 0 6px}
+.cd[hidden]{display:none}
+.cd div{display:grid;min-width:52px}
+.cd b{font:300 clamp(34px,6vw,46px)/1 "Cormorant Garamond",serif;color:var(--head)}
+.cd small{font-size:13px;color:var(--mute);margin-top:6px}
+.cal{margin:20px 0 24px}
+.cal svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5}
+</style>
+<section class="sec invite" id="invite"><div class="wrap">
+  <p class="mono2" aria-label="W N">W<span>N</span></p>
+  <div class="hosts">
+    <div class="l"><p>นางพิมพ์ สุวรรณมณี (ยาย)</p><p>นางวินัย รุลปักษ์ (ป้าเนย)</p><p>นายโกมล อ่อนเจริญ (พ่อ)</p><p>นางรัฐนันท์ ศรีษุวรรณมณี (แม่ทิพย์)</p></div>
+    <div class="and">และ</div>
+    <div class="r"><p>นางอุบล จันทสะโร (ย่า)</p><p>นายบุญเลิศ จันทสะโร (พ่อ)</p><p>นางเรณู จันทสะโร (แม่)</p></div>
+  </div>
+  <p class="inv-t">มีความยินดีขอเรียนเชิญเป็นเกียรติเนื่องในพิธีมงคลสมรส ระหว่าง</p>
+  <div class="pair"><div><b>วิภาวี</b><small>(ชมพู่)</small></div><svg viewBox="0 0 64 44" aria-hidden="true"><path d="M32 40C22 32 12 26 12 17a9 9 0 0 1 17-4"/><path d="M32 40c10-8 20-14 20-23a9 9 0 0 0-17-4"/><circle cx="22" cy="22" r="12"/><circle cx="42" cy="22" r="12"/><path d="M19 8l3-4 3 4-3 3zM39 8l3-4 3 4-3 3z"/></svg><div><b>นราธิป</b><small>(โอ)</small></div></div>
+  <p class="inv-d">17 มกราคม 2570</p>
+  <div class="cd" id="cd" aria-label="นับถอยหลังถึงวันงาน" hidden></div>
+  <a class="btn ghost cal" id="calBtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>บันทึกลงปฏิทิน</a>
+  <p class="sorry">ขออภัยหากมิได้เรียนเชิญด้วยตนเอง</p>
+</div></section>
+
+<style>
+.trip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;background:var(--bg)}
+.trip img{width:100%;aspect-ratio:2/3;object-fit:cover}
+@media(max-width:760px){.trip{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:74%;overflow-x:auto;overflow-y:hidden;touch-action:pan-x pan-y;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 6px}.trip::-webkit-scrollbar{display:none}.trip img{scroll-snap-align:center}}
+</style>
+<div class="trip" role="group" aria-label="ภาพพรีเวดดิ้งคั่นหัวข้อ"><img src="img/32bl.webp" alt="" loading="lazy" style="object-position:88% 50%"><img src="img/15l.webp" alt="" loading="lazy"><img src="img/1l.webp" alt="" loading="lazy"></div>
+
+<style>
+.story .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,6vw,80px);align-items:center}
+.quote{font:300 italic clamp(24px,2.8vw,32px)/1.4 "Cormorant Garamond",Georgia,serif;color:var(--head);margin:24px 0 40px;max-width:17em}
+.big{margin:0;position:relative}
+.big img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.pola{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:6px;max-width:420px}
+.pola figure{margin:0;background:#fbf8f2;padding:9px 9px 26px;box-shadow:0 8px 24px rgba(80,60,40,.14)}
+.pola img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.pola figure:nth-child(1){transform:rotate(-3deg)}.pola figure:nth-child(2){transform:rotate(4deg) translateY(24px)}.pola figure:nth-child(3){transform:rotate(2deg)}.pola figure:nth-child(4){transform:rotate(-4deg) translateY(24px)}
+.story .sprig{left:1%;bottom:20px}
+@media(max-width:820px){.story .wrap{grid-template-columns:1fr}.big{order:2;margin-inline:calc(-1*clamp(20px,5vw,48px))}.pola{margin:0 auto}}
+</style>
+<section class="sec story" id="story"><div class="wrap">
+  <div>
+    <h2>Our story</h2>
+    <p class="quote">“Some love stories take years to begin, and only a moment to be sure.”</p>
+    <div class="pola">
+      <figure><img class="warm" src="img/2s.webp" alt="" loading="lazy"></figure>
+      <figure><img class="warm" src="img/17s.webp" alt="" loading="lazy"></figure>
+      <figure><img class="warm" src="img/12s.webp" alt="" loading="lazy"></figure>
+      <figure><img class="warm" src="img/3s.webp" alt="" loading="lazy"></figure>
+    </div>
+  </div>
+  <figure class="big"><img class="warm" src="img/4cl.webp" alt="นราธิปอุ้มวิภาวีขึ้นกลางทุ่งหญ้าใต้ต้นสนสูง ฟ้าสีคราม" loading="lazy"></figure>
+</div><svg class="sprig"><use href="#sprig"/></svg></section>
+
+<style>
+.married{position:relative;min-height:min(92vh,820px);display:grid;place-items:end center;overflow:hidden;color:#fff;text-align:center;background:#7a634e}
+.married img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.married::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(45,32,20,.72),rgba(45,32,20,.1) 60%)}
+.married .in{position:relative;z-index:1;padding:0 20px clamp(60px,10vh,100px)}
+.married .num,.married h2{color:#fff}
+.married h2{font-size:clamp(30px,5vw,52px)}
+.married h2 span{display:block;font-size:1.35em}
+.married p.t{font-family:Trirong,serif;margin:18px 0 14px}
+.married .d{font:300 20px "Cormorant Garamond",serif;letter-spacing:.3em}
+</style>
+<section class="married" id="wedding">
+  <img class="warm" src="img/5l.webp" alt="บ่าวสาวชูแหวนแต่งงานคู่กัน" loading="lazy">
+  <div class="in"><h2>We're getting <span>married</span></h2><p class="t">เราตัดสินใจเดินทางต่อไปด้วยกัน<br>ในฐานะคู่ชีวิต</p><p class="d">17 01 2027</p></div>
+</section>
+
+<style>
+.day .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,6vw,80px);align-items:center}
+.day h3{font-family:Trirong,serif;font-size:20px;margin:16px 0 26px;color:var(--ink)}
+.sched{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.sched li{display:grid;grid-template-columns:64px 1fr;gap:20px;align-items:center}
+.ico{width:64px;height:64px;border-radius:99px;background:var(--soft);display:grid;place-items:center}
+.ico svg{width:30px;height:30px;stroke:var(--head);fill:none;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.sched b{display:block;font-family:Trirong,serif;font-weight:400;font-size:17px;color:var(--head)}
+.sched small{color:var(--mute);font-size:14px}
+.day .pic{position:relative}
+.day .pic img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px}
+.day .tag{font-size:30px;color:var(--mute);line-height:1.1;margin:22px 0 0;text-align:right}
+@media(max-width:820px){.day .wrap{grid-template-columns:1fr}.day .pic img{aspect-ratio:4/5}}
+</style>
+<section class="sec day" id="details"><div class="wrap">
+  <div>
+    <h2>The wedding day</h2>
+    <h3>พิธีการ</h3>
+    <ol class="sched" id="sched"></ol>
+  </div>
+  <div class="pic"><img class="warm" src="img/34l.webp" alt="วิภาวีและนราธิปยืนแนบแก้มกันในชุดแต่งงาน" loading="lazy" style="object-position:50% 22%"><p class="tag script">Good things take time,<br>but it will be worth it.</p></div>
+</div></section>
+
+<div class="trip" role="group" aria-label="ภาพพรีเวดดิ้งคั่นหัวข้อ"><img src="img/6l.webp" alt="" loading="lazy"><img src="img/10l.webp" alt="" loading="lazy"><img src="img/7l.webp" alt="" loading="lazy"></div>
+
+<style>
+.dress{background:var(--paper);border-block:1px solid var(--line)}
+.dress .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,80px);align-items:center}
+.sw{display:flex;gap:12px;margin:30px 0 34px;flex-wrap:wrap}
+.sw span{width:46px;height:46px;border-radius:99px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.05)}
+.dress h3{font-size:18px;letter-spacing:.14em;text-transform:uppercase;font-weight:400}
+.dress p.t{max-width:24em;margin:12px 0 0}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.strip img{width:100%;aspect-ratio:1/2.4;object-fit:cover}
+@media(min-width:821px){.dress .wrap{max-width:1360px;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(40px,5vw,80px)}.strip{gap:14px}.strip img{aspect-ratio:1/2.3;max-height:78vh}}
+.strip img:nth-child(1){object-position:30% 60%}.strip img:nth-child(2){object-position:40% 45%}.strip img:nth-child(3){object-position:55% 60%}.strip img:nth-child(4){object-position:60% 50%}
+.dress .sprig{left:1%;bottom:16px}
+@media(max-width:820px){.dress .wrap{grid-template-columns:1fr}.strip img{aspect-ratio:1/1.8}}
+</style>
+<section class="sec dress"><div class="wrap">
+  <div>
+    <h2>Dress code</h2>
+    <p class="sub">ขอความร่วมมือแต่งกายโทนสีนี้นะคะ</p>
+    <div class="sw" aria-label="โทนสีของงาน: ชมพู ชมพูอ่อน เบจ เหลืองอ่อน เขียวเซจ"><span style="background:#ffa3a6"></span><span style="background:#ffcfd0"></span><span style="background:#ecd9c0"></span><span style="background:#f4e6a6"></span><span style="background:#8da36a"></span></div>
+    <h3>Wedding theme</h3>
+    <p class="t">หรือแต่งกายในแบบที่คุณรู้สึกสบาย และเป็นตัวเองได้เลยค่ะ เราอยากเห็นทุกคนในแบบที่ดีที่สุด :)</p>
+  </div>
+  <div class="strip">
+    <img class="warm" src="img/21s.webp" alt="" loading="lazy">
+    <img class="warm" src="img/13s.webp" alt="" loading="lazy">
+    <img class="warm" src="img/20s.webp" alt="" loading="lazy">
+    <img class="warm" src="img/18s.webp" alt="" loading="lazy">
+  </div>
+</div><svg class="sprig"><use href="#sprig"/></svg></section>
+
+<style>
+.loc .wrap{max-width:1000px;text-align:center}
+.venue{margin:36px auto 0;border:1px solid var(--line);background:var(--paper);padding:clamp(24px,4vw,44px);position:relative}
+.vgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;text-align:left}
+.house{width:100%;height:auto;color:var(--head)}
+.vlab{font-family:Trirong,serif;color:var(--mute);margin:0 0 4px;font-size:15px}
+.venue h3{font:400 clamp(26px,3.4vw,34px)/1.3 Trirong,serif}
+.venue p{margin:4px 0}
+.near{color:var(--mute)}
+.venue .when{font-family:Trirong,serif;color:var(--head);margin-top:12px}
+.qrrow{display:flex;align-items:center;gap:18px;margin-top:22px;flex-wrap:wrap}
+.qr{display:block;width:112px;padding:8px;background:#fff;border:1px solid var(--line);flex:none}
+.qrsvg{display:block;width:100%;height:auto}
+.scan{font-size:14px;color:var(--mute);margin:0 0 10px!important}
+@media(max-width:760px){.vgrid{grid-template-columns:1fr;text-align:center}.qrrow{justify-content:center}}
+.loc .sprig{right:3%;top:40px;transform:scaleX(-1)}
+</style>
+<section class="sec loc" id="location"><div class="wrap">
+  <h2>Location</h2><p class="sub">สถานที่จัดงาน</p>
+  <div class="venue">
+    <div class="vgrid">
+      <svg class="house" viewBox="0 0 290 210" role="img" aria-label="ภาพวาดลายเส้นบ้านเลขที่ 95 มีต้นไม้ ดอกเดซี่ และแมวสองตัว">
+ <g stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 186h274" fill="none"/>
+  <path d="M88 186V100h120v86" fill="var(--paper)"/>
+  <path d="M72 104 148 46l76 58" fill="#f2c4bf"/>
+  <path d="M72 104 148 46l76 58H72z" fill="#f2c4bf"/>
+  <path d="M182 72V54h12v27" fill="var(--paper)"/>
+  <circle cx="148" cy="80" r="11" fill="var(--paper)"/>
+  <path d="M148 85c-5-3-7-5.5-7-7.7a3.3 3.3 0 0 1 7-1.3 3.3 3.3 0 0 1 7 1.3c0 2.2-2 4.7-7 7.7z" fill="#ffa3a6" stroke-width="1.2"/>
+  <path d="M133 186v-40a15 15 0 0 1 30 0v40" fill="#cfdab8"/><circle cx="156" cy="166" r="1.8" fill="currentColor"/>
+  <rect x="100" y="118" width="24" height="24" rx="2" fill="#fbf1cf"/><path d="M112 118v24M100 130h24" fill="none"/>
+  <rect x="172" y="118" width="24" height="24" rx="2" fill="#fbf1cf"/><path d="M184 118v24M172 130h24" fill="none"/>
+  <path d="M98 146c4-4 8-4 12 0s8 4 12 0M170 146c4-4 8-4 12 0s8 4 12 0" fill="none" stroke-width="1.2"/>
+  <path d="M141 186c-3 6-8 11-14 16M155 186c3 6 8 11 14 16" fill="none"/>
+  <path d="M248 186v-44" fill="none"/><circle cx="248" cy="124" r="22" fill="#d6dfbf"/><path d="M240 122c4 2 7 5 8 10M256 116c-4 3-7 7-8 12" fill="none" stroke-width="1.2"/>
+  <path d="M212 186v-26" fill="none"/><rect x="200" y="148" width="24" height="15" rx="2" fill="var(--paper)"/>
+  <path d="M28 186c0-14 4-23 11-23s11 9 11 23z" fill="#f4e8d6"/><circle cx="39" cy="154" r="9.5" fill="#f4e8d6"/><ellipse cx="39" cy="157" rx="5.5" ry="4.5" fill="#5f4d42" stroke="none"/><path d="M31 149l1-9 6 5M47 149l-1-9-6 5" fill="#5f4d42"/><path d="M50 182c9 1 12-6 7-11" fill="none"/>
+  <path d="M60 186c0-15 5-25 13-25s13 10 13 25z" fill="#dcd8d2"/><circle cx="73" cy="151" r="10.5" fill="#dcd8d2"/><path d="M64 146l1-10 7 6M82 146l-1-10-7 6" fill="#dcd8d2"/><path d="M60 183c-9 0-11-7-6-12" fill="none"/>
+  <circle cx="69.5" cy="151" r="1.2" fill="currentColor" stroke="none"/><circle cx="76.5" cy="151" r="1.2" fill="currentColor" stroke="none"/><circle cx="36" cy="155.5" r="1" fill="#9fc3e6" stroke="none"/><circle cx="42" cy="155.5" r="1" fill="#9fc3e6" stroke="none"/>
+ </g>
+ <text x="212" y="159.5" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="11" fill="currentColor">95</text>
+ <g fill="#fff" stroke="currentColor" stroke-width="1"><circle cx="112" cy="181" r="3.2"/><circle cx="118" cy="183" r="3.2"/><circle cx="180" cy="181" r="3.2"/><circle cx="266" cy="181" r="3.2"/><circle cx="273" cy="183" r="3.2"/><circle cx="20" cy="182" r="3.2"/></g>
+ <g fill="#f4d77a"><circle cx="112" cy="181" r="1.2"/><circle cx="118" cy="183" r="1.2"/><circle cx="180" cy="181" r="1.2"/><circle cx="266" cy="181" r="1.2"/><circle cx="273" cy="183" r="1.2"/><circle cx="20" cy="182" r="1.2"/></g>
+ <path d="M226 40c-3-2-4.5-3.5-4.5-5a2.2 2.2 0 0 1 4.5-1 2.2 2.2 0 0 1 4.5 1c0 1.5-1.5 3-4.5 5zM240 26c-2-1.4-3-2.4-3-3.4a1.5 1.5 0 0 1 3-.7 1.5 1.5 0 0 1 3 .7c0 1-1 2-3 3.4z" fill="#ffa3a6"/>
+</svg>
+      <div class="vinfo">
+        <p class="vlab">สถานที่จัดงาน</p>
+        <h3 id="vName"></h3>
+        <p id="vAddr"></p>
+        <p id="vNear" class="near"></p>
+        <p class="when" id="vWhen"></p>
+        <div class="qrrow">
+          <a class="qr" id="vQr" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="qrsvg" role="img" aria-label="QR code แผนที่ Google Maps" shape-rendering="crispEdges"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#3d342c" d="M2 2.5h7m1 0h8m2 0h1m3 0h7m-29 1h1m5 0h1m1 0h1m2 0h1m2 0h1m4 0h1m2 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h4m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h4m3 0h3m1 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h4m1 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m4 0h1m1 0h1m2 0h1m5 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h1m1 0h1m1 0h2m1 0h1m-17 1h1m2 0h7m2 0h3m1 0h1m4 0h1m2 0h1m1 0h3m-29 1h2m5 0h1m1 0h6m4 0h2m3 0h1m1 0h2m-28 1h3m2 0h2m2 0h5m1 0h4m3 0h1m3 0h1m-27 1h5m2 0h2m1 0h2m3 0h1m1 0h1m1 0h2m2 0h3m2 0h1m-26 1h2m1 0h1m2 0h4m1 0h2m1 0h1m2 0h1m1 0h1m5 0h1m-29 1h3m6 0h4m2 0h4m3 0h7m-29 1h2m1 0h1m2 0h2m2 0h4m1 0h1m2 0h5m1 0h1m1 0h1m1 0h1m-29 1h3m2 0h1m1 0h2m3 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h1m-26 1h1m1 0h4m2 0h1m3 0h1m2 0h3m4 0h1m-26 1h4m1 0h1m4 0h3m2 0h1m1 0h1m1 0h3m2 0h1m1 0h2m-28 1h2m2 0h3m2 0h3m1 0h4m1 0h2m1 0h2m1 0h2m2 0h1m-29 1h2m1 0h3m2 0h1m2 0h3m1 0h2m1 0h1m5 0h3m-27 1h2m4 0h1m3 0h2m1 0h1m2 0h2m1 0h9m-20 1h2m4 0h2m1 0h2m1 0h1m3 0h2m-26 1h7m1 0h2m1 0h2m1 0h2m2 0h3m1 0h1m1 0h2m-26 1h1m5 0h1m1 0h4m3 0h3m1 0h2m3 0h1m2 0h2m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h5m1 0h1m2 0h7m1 0h1m-28 1h1m1 0h3m1 0h1m1 0h4m2 0h1m1 0h2m1 0h1m1 0h1m6 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m1 0h1m2 0h1m1 0h2m1 0h1m2 0h2m1 0h3m-29 1h1m5 0h1m2 0h3m1 0h2m1 0h1m1 0h1m3 0h5m1 0h1m-29 1h7m1 0h3m2 0h2m5 0h2"/></svg></a>
+          <div><p class="scan">สแกน QR เพื่อเปิด Google Maps</p><a class="btn" id="vMap" target="_blank" rel="noopener">Get directions <span aria-hidden="true">→</span></a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><svg class="sprig"><use href="#sprig"/></svg></section>
+
+<div class="trip" role="group" aria-label="ภาพพรีเวดดิ้งคั่นหัวข้อ"><img src="img/14l.webp" alt="" loading="lazy"><img src="img/31cl.webp" alt="" loading="lazy"><img src="img/35l.webp" alt="" loading="lazy"></div>
+
+<style>
+.rsvp{background:var(--paper);border-block:1px solid var(--line)}
+.rsvp .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,80px);align-items:start}
+.rsvp .lead{margin:16px 0 0;max-width:26em}
+.rsvp .side img{margin-top:30px;width:100%;aspect-ratio:4/5;object-fit:cover}
+form{display:grid;gap:22px}
+label,.lbl{display:block;font-size:14px;font-weight:400;margin-bottom:8px;color:var(--head)}
+input[type=text],input[type=tel],select,textarea{width:100%;font-size:16px;min-height:46px;padding:10px 14px;border:1px solid var(--line);border-radius:3px;background:var(--bg)}
+textarea{min-height:100px;resize:vertical}
+.opts{display:grid;gap:8px}
+.opts.row{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.opt{display:flex;align-items:center;gap:10px;margin:0;font-weight:300;color:var(--ink);min-height:36px;cursor:pointer}
+.opt input{width:18px;height:18px;accent-color:var(--olive);margin:0;flex:none}
+.hid{display:none!important}
+.msg{padding:26px;border:1px solid var(--line);background:var(--bg)}
+.msg h3{font-family:Trirong,serif;font-size:22px;margin:0 0 8px}
+.msg p{margin:0 0 14px}
+.msg pre{white-space:pre-wrap;font:inherit;font-size:14px;background:var(--paper);padding:12px;margin:0 0 14px;border:1px solid var(--line)}
+.fine{font-size:13px;color:var(--mute);margin:0}
+.rsvp .sprig{right:2%;bottom:20px}
+@media(max-width:820px){.rsvp .wrap{grid-template-columns:1fr}.rsvp .side img{display:none}}
+</style>
+<section class="sec rsvp" id="rsvp"><div class="wrap">
+  <div class="side">
+    <h2>RSVP</h2>
+    <p class="lead" id="rsvpLead">เรายินดีมาก หากคุณเป็นส่วนหนึ่งของวันสำคัญของเรา กรุณายืนยันการเข้าร่วมงาน</p>
+    <img class="warm" src="img/36s.webp" alt="วิภาวีและนราธิปในชุดแต่งงาน ยิ้มมองกล้อง" loading="lazy">
+  </div>
+  <div>
+    <form id="form" novalidate>
+      <input type="text" id="rHp" class="hid" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div><label for="rName">ชื่อ - นามสกุล *</label><input type="text" id="rName" autocomplete="name" required placeholder="กรอกชื่อ-นามสกุล"></div>
+      <div><span class="lbl">จะมาร่วมงานหรือไม่? *</span>
+        <div class="opts"><label class="opt"><input type="radio" name="att" id="aY" value="yes" checked> ยินดีไปร่วมงาน</label><label class="opt"><input type="radio" name="att" id="aN" value="no"> ขอแสดงความยินดีจากที่ไกล ๆ</label></div>
+      </div>
+      <div class="yes"><label for="rCount">จำนวนผู้ร่วมงาน *</label><select id="rCount"><option value="">เลือกจำนวน</option><option value="1">1 ท่าน</option><option value="2">2 ท่าน</option><option value="3">3 ท่าน</option><option value="4">4 ท่าน</option><option value="5">5 ท่าน</option></select></div>
+      <div class="yes"><span class="lbl">มีข้อจำกัดด้านอาหารหรือแพ้อาหารหรือไม่?</span>
+        <div class="opts row"><label class="opt"><input type="checkbox" value="ไม่มี" id="f0"> ไม่มี</label><label class="opt"><input type="checkbox" value="อาหารมังสวิรัติ" id="f1"> อาหารมังสวิรัติ</label><label class="opt"><input type="checkbox" value="อาหารฮาลาล" id="f2"> อาหารฮาลาล</label><label class="opt"><input type="checkbox" value="แพ้อาหาร" id="f3"> แพ้อาหาร (โปรดระบุ)</label></div>
+        <input type="text" id="rFood" class="hid" placeholder="ระบุอาหารที่แพ้" style="margin-top:10px">
+      </div>
+      <div><label for="rPhone">เบอร์โทร (ไม่บังคับ)</label><input type="tel" id="rPhone" autocomplete="tel" inputmode="tel" placeholder="08x-xxx-xxxx"></div>
+      <div><label for="rWish">ข้อความถึงบ่าวสาว (ถ้ามี)</label><textarea id="rWish" placeholder="เขียนข้อความได้ที่นี่..."></textarea></div>
+      <div><button class="btn" type="submit" id="send">Send RSVP <span aria-hidden="true">→</span></button></div>
+      <p class="fine" id="formNote">ชื่อและข้อความของท่านจะแสดงในกล่อง Love notes ส่วนรายละเอียดอื่นเห็นเฉพาะบ่าวสาว</p>
+    </form>
+    <div class="msg" id="done" hidden></div>
+  </div>
+</div><svg class="sprig"><use href="#sprig"/></svg></section>
+
+<!-- ============ GIFT ============ -->
+<style>
+.gift{text-align:center;overflow:hidden}
+.gift h2,.gift .sub{text-align:center}
+.gift .sprig{left:4%;bottom:30px}
+@media(max-width:600px){.gift .sprig{display:none}}
+.btn.thb{font:400 14px Trirong,serif;letter-spacing:.02em;text-transform:none}
+.gift .lead{max-width:30em;margin:18px auto 0;font-size:16px}
+.gstage{position:relative;width:min(84vw,330px);margin:clamp(150px,22vw,170px) auto 0}
+.genv{position:relative;width:100%;aspect-ratio:3/2}
+.g-back{position:absolute;inset:0;border-radius:4px;background:linear-gradient(180deg,#e9e2c4,#e3dbbb);box-shadow:0 22px 44px -18px rgba(80,60,30,.35)}
+.g-letter{position:absolute;left:7%;right:7%;bottom:7%;height:calc(100% + 132px);z-index:1;background:#fffdf8;border-radius:6px;box-shadow:0 2px 10px rgba(80,60,30,.12);padding:18px 18px 0;display:grid;justify-items:center;align-content:start;gap:8px;color:#6c5d51;transition:translate 1.3s cubic-bezier(.2,.7,.2,1)}
+.anim .gstage:not(.shown) .g-letter{translate:0 130px}
+.g-letter .sm{font:300 italic 16px "Cormorant Garamond",serif;letter-spacing:.06em;margin:0}
+.qrbox{position:relative;width:min(56vw,184px);aspect-ratio:1;padding:10px;background:#fff}
+.qrbox::before,.qrbox::after{content:"";position:absolute;inset:0;border:2px solid #e48a92;border-radius:10px;clip-path:polygon(0 0,26% 0,26% 6%,6% 6%,6% 26%,0 26%,0 74%,6% 74%,6% 94%,26% 94%,26% 100%,74% 100%,74% 94%,94% 94%,94% 74%,100% 74%,100% 26%,94% 26%,94% 6%,74% 6%,74% 0,100% 0,100% 100%,0 100%)}
+.qrbox::after{clip-path:polygon(0 0,26% 0,26% 2.4%,2.4% 2.4%,2.4% 26%,0 26%,0 0,74% 0,100% 0,100% 26%,97.6% 26%,97.6% 2.4%,74% 2.4%,74% 0,100% 74%,100% 100%,74% 100%,74% 97.6%,97.6% 97.6%,97.6% 74%,100% 74%,26% 100%,0 100%,0 74%,2.4% 74%,2.4% 97.6%,26% 97.6%,26% 100%);display:none}
+.qrbox img{width:100%;height:100%;image-rendering:auto;border-radius:4px}
+.qrbox .heart{position:absolute;left:50%;top:50%;translate:-50% -50%;width:40px;height:40px;border-radius:99px;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
+.qrbox .heart[hidden]{display:none}
+.qrbox .heart svg{width:22px;height:22px;fill:#e48a92}
+.sample{position:absolute;top:-15px;right:-22px;rotate:12deg;background:#ffcfd0;color:#9e1c2b;font:500 12px Trirong,serif;padding:2px 12px;border-radius:99px;box-shadow:0 2px 6px rgba(158,28,43,.15)}
+.g-front{position:absolute;inset:0;z-index:2;border-radius:4px;background:linear-gradient(175deg,#f4efd7,#efe9cd);clip-path:polygon(0 16%,50% 60%,100% 16%,100% 100%,0 100%)}
+.g-front svg{position:absolute;inset:0;width:100%;height:100%}
+.g-front svg path{fill:none;stroke:rgba(140,120,70,.28);stroke-width:1;vector-effect:non-scaling-stroke}
+.g-seal{position:absolute;z-index:3;left:50%;top:60%;width:54px;height:54px;translate:-50% -50%;filter:drop-shadow(0 3px 3px rgba(70,10,15,.3))}
+.g-note{position:absolute;z-index:3;left:0;right:0;bottom:13%;font:400 22px/1 Allura,cursive;color:#998a7c;margin:0}
+.daisy{position:absolute;width:34px;height:34px;pointer-events:none}
+.daisy.a{left:-26px;top:-46px;rotate:-12deg}.daisy.b{right:-30px;top:18%;width:26px;height:26px;rotate:20deg}.daisy.c{left:-18px;bottom:-14px;width:24px;height:24px}
+.gheart{position:absolute;fill:#ffa3a6;width:14px;height:14px;pointer-events:none;animation:bob 3.4s ease-in-out infinite}
+.gheart.a{right:-8px;top:-120px}.gheart.b{left:8px;top:-150px;width:10px;height:10px;animation-delay:-1.4s;fill:#ffcfd0}
+@keyframes bob{50%{translate:0 -8px}}
+.ginfo{margin:34px auto 0;display:grid;gap:4px;justify-items:center}
+.ginfo p{margin:0}.ginfo .k{color:var(--mute);font-size:14px}.ginfo .v{color:var(--head);font-size:18px}
+.gbtns{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:22px}
+.gbtns:not(:has(:not([hidden]))){display:none}
+.gift .fine{margin-top:14px}
+.gbtns [hidden]{display:none}
+</style>
+<section class="sec gift" id="gift"><div class="wrap">
+  <h2>Wedding gift</h2><p class="sub">With love &amp; gratitude</p>
+  <p class="lead">การมาของคุณ คือของขวัญที่มีค่าที่สุดสำหรับเราแล้ว<br>หากอยากร่วมส่งความยินดี สามารถสแกน QR ด้านล่างได้เลยนะคะ</p>
+  <div class="gstage rvb" id="gStage">
+    <svg class="gheart a" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg>
+    <svg class="gheart b" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg>
+    <svg class="daisy a" aria-hidden="true"><use href="#daisy"/></svg>
+    <svg class="daisy b" aria-hidden="true"><use href="#daisy"/></svg>
+    <div class="genv">
+      <span class="g-back"></span>
+      <div class="g-letter">
+        <p class="sm">scan with love</p>
+        <div class="qrbox"><img id="gQr" src="img/gift-qr.png" alt="QR code สำหรับร่วมแสดงความยินดีกับบ่าวสาว" loading="lazy" decoding="async"><span class="heart" id="gHeart" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></span><span class="sample" id="gSample">ตัวอย่าง</span></div>
+      </div>
+      <span class="g-front"><svg viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200 L140 112 M300 200 L160 112"/></svg></span>
+      <svg class="g-seal" viewBox="0 0 100 100" aria-hidden="true"><use href="#gseal"/></svg>
+      <p class="g-note">thank you</p>
+    </div>
+    <svg class="daisy c" aria-hidden="true"><use href="#daisy"/></svg>
+  </div>
+  <div class="ginfo" id="gInfo"></div>
+  <div class="gbtns"><button class="btn ghost thb" id="gCopy" type="button" hidden>คัดลอกเลขบัญชี</button></div>
+  <p class="fine">กดค้างที่รูป QR (บนคอมคลิกขวา) เพื่อบันทึกรูป แล้วเปิดสแกนจากแอปธนาคารได้เลยค่ะ</p>
+</div><svg class="sprig"><use href="#sprig"/></svg></section>
+
+<style>
+.notes .wrap{max-width:980px}
+.notes .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px;margin-top:34px}
+.lnote{display:grid;grid-template-columns:24px 1fr;gap:14px;padding:22px;border:1px solid var(--line);background:var(--paper)}
+.lnote svg{width:18px;height:18px;fill:#d4a497;margin-top:4px}
+.lnote p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px}
+.lnote b{display:block;margin-top:8px;font-weight:400;font-size:14px;color:var(--mute)}
+.empty{color:var(--mute);margin:30px 0 0}
+.notes .ty{font-size:34px;color:var(--mute);margin:34px 0 0;line-height:1.1}
+.notes .sprig{right:4%;bottom:30px}
+</style>
+<section class="sec notes" id="notes"><div class="wrap">
+  <h2>Love notes</h2><p class="sub">ฝากข้อความถึงเราได้ที่นี่</p>
+  <div class="grid" id="wall"></div>
+  <p class="empty" id="wallEmpty">ยังไม่มีข้อความ — ฝากข้อความถึงบ่าวสาวได้ในแบบฟอร์ม RSVP ด้านบน</p>
+  <p class="ty script">Thank you<br>for your kind words</p>
+</div><svg class="sprig"><use href="#sprig"/></svg></section>
+
+<style>
+.gal{background:var(--paper);border-top:1px solid var(--line)}
+.gal .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px}
+.collage{columns:3 220px;column-gap:12px}
+.collage button{display:block;width:100%;margin:0 0 12px;padding:0;border:0;background:var(--soft);overflow:hidden;cursor:zoom-in;break-inside:avoid}
+.collage img{width:100%;object-fit:cover;transition:transform .6s}
+.collage button:hover img{transform:scale(1.04)}
+.more{text-align:center;margin-top:30px}
+.more button[hidden]{display:none}
+</style>
+<section class="sec gal" id="gallery"><div class="wrap">
+  <div class="head"><div><h2>Our gallery</h2><p class="sub">เก็บภาพความทรงจำเล็ก ๆ ก่อนเริ่มบทใหม่ของเรา</p></div></div>
+  <div class="collage" id="grid"></div>
+  <div class="more"><button class="btn ghost" id="moreBtn" type="button">View more <span aria-hidden="true">→</span></button></div>
+</div></section>
+
+<style>
+.thanks{position:relative;min-height:min(90vh,780px);display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;background:#6e5847}
+.thanks img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.thanks::after{content:"";position:absolute;inset:0;background:rgba(70,52,38,.55)}
+.thanks .in{position:relative;z-index:1;padding:40px 20px;max-width:560px}
+.thanks .num,.thanks h2{color:#fff}
+.thanks .en{font:300 italic 20px "Cormorant Garamond",serif;margin:10px 0 26px}
+.thanks .nm{font:300 28px "Cormorant Garamond",serif;margin:0}
+.thanks .d{letter-spacing:.3em;font-family:"Cormorant Garamond",serif;margin:4px 0 22px}
+.thanks .t{font-family:Trirong,serif;margin:0}
+.thanks .see{font-size:30px;margin:28px 0 0}
+</style>
+<section class="thanks">
+  <img class="warm" src="img/21l.webp" alt="" loading="lazy">
+  <div class="in"><h2>Thank you</h2><p class="en">for being part of our story.</p><p class="nm">Wipawee &amp; Narathip</p><p class="d">17 01 2027</p><p class="t">ขอบคุณที่ร่วมเดินทางมากับเรา และขอบคุณที่มาร่วมเป็นส่วนหนึ่งในวันที่สำคัญที่สุดวันหนึ่งของชีวิต</p><p class="see script">See you on our wedding day ♡</p></div>
+</section>
+
+<style>
+.admin{border-top:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0}
+.stats div{background:var(--paper);border:1px solid var(--line);padding:18px}
+.stats b{display:block;font:300 42px/1 "Cormorant Garamond",serif;color:var(--head)}
+.stats small{color:var(--mute)}
+.admin .bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:400;color:var(--mute)}
+.tscroll{overflow-x:auto}
+@media(max-width:600px){.stats{grid-template-columns:1fr 1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<section class="sec admin" id="admin" hidden><div class="wrap">
+  <div class="bar"><div><p class="sub">สำหรับบ่าวสาว</p><h2>RSVP summary</h2></div><button class="btn ghost" id="copyList" type="button">คัดลอกรายชื่อ</button></div>
+  <div class="stats" id="stats"></div>
+  <div class="tscroll"><table class="stack"><thead><tr><th>ชื่อ</th><th>มา?</th><th>จำนวน</th><th>อาหาร</th><th>เบอร์โทร</th><th>ส่งเมื่อ</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div></section>
+
+<style>
+footer{text-align:center;padding:50px 20px 56px;background:var(--bg)}
+footer .nm{font-size:44px;color:var(--head);margin:0}
+footer .links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin:18px 0 10px}
+footer a{color:var(--mute);text-decoration:none;font:400 13px "Cormorant Garamond",serif;letter-spacing:.14em;text-transform:uppercase;padding:6px 0}
+footer .h{color:#d4a497}
+</style>
+<footer><p class="nm script">Wipawee &amp; Narathip</p><div class="links"><a href="#top">Home</a><a href="#story">Our story</a><a href="#wedding">Wedding</a><a href="#details">Details</a><a href="#rsvp">RSVP</a><a href="#gift">Gift</a><a href="#gallery">Gallery</a></div><div class="h">♡</div></footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(28,22,17,.95);display:flex;flex-direction:column}
+.lb[hidden]{display:none}
+.lb .top{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;color:#efe6d6;font-size:14px}
+.lb .rail{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.lb .rail::-webkit-scrollbar{display:none}
+.lb .slide{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center;padding:0 12px 16px}
+.lb .slide img{max-width:100%;max-height:calc(100svh - 90px);object-fit:contain}
+.lb button{width:48px;height:48px;border-radius:99px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:22px;cursor:pointer;display:grid;place-items:center}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%)}
+.lb .prev{left:14px}.lb .next{right:14px}
+@media(max-width:600px){.lb .nav{display:none}}
+</style>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="ดูภาพขนาดใหญ่">
+  <div class="top"><span id="lbCount"></span><button id="lbClose" aria-label="ปิด">✕</button></div>
+  <div class="rail" id="rail"></div>
+  <button class="nav prev" id="lbPrev" aria-label="ภาพก่อนหน้า">‹</button>
+  <button class="nav next" id="lbNext" aria-label="ภาพถัดไป">›</button>
+</div>
+
+<script>
+{
+// ===== ข้อมูลงาน (แก้ได้ที่นี่) =====
+const EVENT={
+  when:"วันอาทิตย์ที่ 17 มกราคม 2570",
+  venue:"บ้านเลขที่ 95 ม.4",
+  address:"ต.เขารูปช้าง อ.เมือง จ.สงขลา",
+  near:"(ทางเข้าวัดเกาะถ้ำ)",
+  mapUrl:"https://maps.app.goo.gl/QH2kziJnawLBBJN8A",
+  rsvpBy:"",   // เช่น "ภายในวันที่ 10 มกราคม 2570"
+  sheetUrl:"",  // URL ของ Google Apps Script (Web app) ที่ลงท้ายด้วย /exec — ใส่แล้ว RSVP จะเข้า Google Sheet
+  gift:{             // ซองช่วยงาน — เปลี่ยนรูปที่ img/gift-qr.png แล้วตั้ง sample:false
+    sample:false,
+    badge:"พร้อมเพย์", // ป้ายเล็กมุมการ์ด QR
+    bank:"กรุงไทย · พร้อมเพย์",
+    name:"วิภาวี อ่อนเจริญ",
+    number:""        // เลขบัญชี / พร้อมเพย์ (ถ้ามี จะมีปุ่มคัดลอก)
+  }
+};
+const ICO={
+  khan:'<path d="M12 6c-1 4 0 8 4 10 4-2 5-6 4-10-2 2-3 2-4 0-1 2-2 2-4 0z"/><path d="M9 16h14l-2 4H11z"/><path d="M14 20v4M18 20v4M11 27h10l-2-3h-6z"/>',
+  bowl:'<path d="M5 16h22a11 10 0 0 1-22 0z"/><path d="M10 16c0-4 2.7-6.5 6-6.5s6 2.5 6 6.5"/><path d="M14.5 9.5h3M12 28h8"/>',
+  dine:'<circle cx="16" cy="17" r="7"/><circle cx="16" cy="17" r="4"/><path d="M5 7v5a2 2 0 0 0 2 2v12M7 7v5M9 7v5a2 2 0 0 1-2 2"/><path d="M26 26V16"/><ellipse cx="26" cy="11" rx="2.2" ry="4"/>'
+};
+const SCHED=[["khan","แห่ขันหมาก","09.09 น."],["bowl","พิธีสงฆ์","10.30 น."],["dine","ร่วมรับประทานอาหาร","17.00 น. เป็นต้นไป"]];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+
+$('sched').innerHTML=SCHED.map(([i,n,t])=>`<li><span class="ico"><svg viewBox="0 0 32 32">${ICO[i]}</svg></span><div><b>${n}</b><small>${t}</small></div></li>`).join('');
+$('vName').textContent=EVENT.venue;$('vWhen').textContent=EVENT.when;$('vAddr').textContent=EVENT.address;$('vNear').textContent=EVENT.near;
+$('vMap').href=$('vQr').href=EVENT.mapUrl.startsWith('https://')?EVENT.mapUrl:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(EVENT.venue+' '+EVENT.address);
+if(EVENT.rsvpBy)$('rsvpLead').textContent+=' '+EVENT.rsvpBy;
+{const g=EVENT.gift,bd=$('gSample');if(g.sample)bd.textContent='ตัวอย่าง';else if(g.badge)bd.textContent=g.badge;else bd.hidden=true;$('gHeart').hidden=!g.sample;
+ $('gInfo').innerHTML=[['ธนาคาร',g.bank],['ชื่อบัญชี',g.name],['เลขบัญชี',g.number]].filter(r=>r[1]).map(([k,v])=>`<p class="k">${k}</p><p class="v">${esc(v)}</p>`).join('');
+ if(g.number){const b=$('gCopy');b.hidden=false;b.onclick=async()=>{try{await navigator.clipboard.writeText(g.number.replace(/[^0-9]/g,''));b.textContent='คัดลอกแล้ว ♡'}catch{b.textContent='กดค้างที่เลขเพื่อคัดลอก'}}}}
+const WED=new Date('2027-01-17T09:09:00+07:00').getTime(),cdEl=$('cd');
+const cdTick=()=>{const s=Math.floor((WED-Date.now())/1000);if(s<=0){cdEl.hidden=true;return false}
+  cdEl.hidden=false;cdEl.innerHTML=[[s/86400|0,'วัน'],[s%86400/3600|0,'ชั่วโมง'],[s%3600/60|0,'นาที'],[s%60,'วินาที']].map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('');return true};
+if(cdTick())setInterval(cdTick,1000);
+$('calBtn').href='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:'งานแต่งงาน วิภาวี & นราธิป',dates:'20270117T090900/20270117T210000',ctz:'Asia/Bangkok',details:'แห่ขันหมาก 09.09 น. · พิธีสงฆ์ 10.30 น. · ร่วมรับประทานอาหาร 17.00 น. เป็นต้นไป\nแผนที่: '+EVENT.mapUrl,location:EVENT.venue+' '+EVENT.address+' '+EVENT.near}).toString();
+
+// nav
+const nav=$('nav'),menu=$('menu');
+const solid=()=>nav.classList.toggle('solid',scrollY>innerHeight*.75);
+addEventListener('scroll',solid,{passive:true});solid();
+$('burger').onclick=()=>{menu.hidden=false;document.body.style.overflow='hidden'};
+const shut=()=>{menu.hidden=true;document.body.style.overflow=''};
+$('menuX').onclick=shut;menu.addEventListener('click',e=>{if(e.target.tagName==='A')shut()});
+
+
+// envelope + music
+const env=$('env'),bgm=$('bgm'),mb=$('musicBtn');
+const setMusic=on=>{mb.classList.toggle('on',on);mb.setAttribute('aria-label',on?'หยุดเพลง':'เปิดเพลง')};
+const playMusic=()=>{const p=bgm.play();if(p)p.then(()=>{mb.hidden=false;setMusic(true)}).catch(()=>{})};
+mb.onclick=()=>{if(bgm.paused)playMusic();else{bgm.pause();setMusic(false)}};
+bgm.addEventListener('error',()=>{mb.hidden=true});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const petals=()=>{
+  const c=document.createElement('canvas'),W=innerWidth,H=innerHeight,dpr=Math.min(devicePixelRatio||1,2);
+  c.style.cssText=`position:fixed;inset:0;z-index:120;pointer-events:none;width:${W}px;height:${H}px`;c.width=W*dpr;c.height=H*dpr;document.body.appendChild(c);
+  const x=c.getContext('2d');x.scale(dpr,dpr);
+  const P=Array.from({length:W<600?30:48},()=>({x:Math.random()*W,y:-20-Math.random()*H*.45,d:Math.random()<.45,r:7+Math.random()*7,a:Math.random()*6.28,va:(Math.random()-.5)*.06,vy:2.6+Math.random()*2.2,sw:Math.random()*6.28,swa:.5+Math.random()*1.2}));
+  const draw=p=>{x.save();x.translate(p.x,p.y);x.rotate(p.a);x.strokeStyle='rgba(140,120,95,.35)';x.lineWidth=.6;x.fillStyle='#fff';
+    if(p.d){for(let k=0;k<10;k++){x.rotate(Math.PI/5);x.beginPath();x.ellipse(0,-p.r*.62,p.r*.22,p.r*.55,0,0,6.283);x.fill();x.stroke()}x.fillStyle='#f2c94c';x.beginPath();x.arc(0,0,p.r*.32,0,6.283);x.fill()}
+    else{x.beginPath();x.ellipse(0,0,p.r*.28,p.r*.72,0,0,6.283);x.fill();x.stroke()}x.restore()};
+  const t0=performance.now();
+  const step=now=>{const t=now-t0;x.clearRect(0,0,W,H);x.globalAlpha=t>5000?Math.max(0,1-(t-5000)/1200):1;let alive=0;
+    for(const p of P){p.y+=p.vy;p.sw+=.025;p.x+=Math.sin(p.sw)*p.swa;p.a+=p.va;if(p.y<H+30){alive++;draw(p)}}
+    if(alive&&t<6200)requestAnimationFrame(step);else c.remove()};
+  requestAnimationFrame(step)};
+$('envBtn').onclick=()=>{
+  if(env.classList.contains('open'))return;
+  env.classList.add('open');playMusic();$('top').classList.add('go');if(!reduce)petals();
+  const top=()=>scrollTo({top:0,left:0,behavior:'instant'});top();
+  setTimeout(()=>{top();env.classList.add('gone');document.documentElement.classList.remove('locked');top()},reduce?50:1700);
+  setTimeout(()=>env.remove(),reduce?900:2700);
+};
+
+// gallery
+const order=[33,60,18,48,1,46,14,3,56,9,12,40,16,'4c',61,2,49,7,54,5,15,45,6,47,11,52,10,8,57,17,35,59,13,20,50,21,'31c',42,36,55,34,26,41,24,53,28,51,23,43,25,58,27,29,44,30,'32b'];
+const ratios=['4/5','1/1','3/4','4/3','4/5','3/4'];
+const STEP=12;let shown=0;const grid=$('grid'),moreBtn=$('moreBtn');
+const more=()=>{
+  const next=order.slice(shown,shown+STEP);
+  grid.insertAdjacentHTML('beforeend',next.map((n,k)=>{const i=shown+k;return `<button type="button" data-i="${i}" aria-label="เปิดภาพที่ ${i+1}"><img class="warm" src="img/${n}s.webp" alt="ภาพพรีเวดดิ้งของวิภาวีและนราธิป" loading="lazy" decoding="async" style="aspect-ratio:${ratios[i%ratios.length]}"></button>`}).join(''));
+  shown+=next.length;moreBtn.hidden=shown>=order.length;
+  window.revealMark?.(grid);
+};
+moreBtn.onclick=more;more();
+if('IntersectionObserver' in window){
+  const near=()=>{const r=moreBtn.getBoundingClientRect();return !moreBtn.hidden&&r.top<innerHeight+400};
+  const sio=new IntersectionObserver(es=>{if(es[0].isIntersecting){more();requestAnimationFrame(()=>{if(near())more()})}},{rootMargin:'0px 0px 400px 0px'});
+  sio.observe(moreBtn);
+}
+
+// lightbox
+const lb=$('lb'),rail=$('rail');let cur=0,lastFocus=null;
+const upd=()=>{$('lbCount').textContent=`${cur+1} / ${order.length}`};
+const go=i=>{cur=Math.max(0,Math.min(order.length-1,i));rail.children[cur]?.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})};
+const open=i=>{lastFocus=document.activeElement;
+  rail.innerHTML=order.map((n,k)=>`<div class="slide"><img class="warm" src="img/${n}l.webp" alt="ภาพที่ ${k+1}" loading="${Math.abs(k-i)<2?'eager':'lazy'}"></div>`).join('');
+  lb.hidden=false;document.body.style.overflow='hidden';cur=i;rail.scrollLeft=rail.clientWidth*i;upd();$('lbClose').focus()};
+const close=()=>{lb.hidden=true;document.body.style.overflow='';rail.innerHTML='';lastFocus?.focus()};
+rail.addEventListener('scroll',()=>{cur=Math.round(rail.scrollLeft/rail.clientWidth);upd()},{passive:true});
+grid.addEventListener('click',e=>{const b=e.target.closest('button');if(b)open(+b.dataset.i)});
+$('lbClose').onclick=close;$('lbPrev').onclick=()=>go(cur-1);$('lbNext').onclick=()=>go(cur+1);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden)shut();if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
+
+// RSVP
+const form=$('form'),done=$('done');
+const yes=()=>$('aY').checked;
+const foods=()=>['f0','f1','f2','f3'].filter(id=>$(id).checked).map(id=>$(id).value);
+const sync=()=>{form.querySelectorAll('.yes').forEach(el=>el.classList.toggle('hid',!yes()));$('rFood').classList.toggle('hid',!$('f3').checked)};
+form.addEventListener('change',e=>{if(e.target.id==='f0'&&e.target.checked)['f1','f2','f3'].forEach(id=>$(id).checked=false);else if(/^f[123]$/.test(e.target.id)&&e.target.checked)$('f0').checked=false;sync()});
+sync();
+let db=null,uid=null;
+const ready=(async()=>{try{db=await claude.use('db');const u=await claude.use('user');uid=u?await u.id():null}catch(e){db=null}return !!(db&&uid)})();
+const foodText=r=>[...(r.foods||[]).filter(f=>f!=='แพ้อาหาร'),r.allergy?`แพ้: ${r.allergy}`:''].filter(Boolean).join(', ');
+const summary=r=>`RSVP งานแต่ง Wipawee & Narathip\nชื่อ: ${r.name}\n${r.attend==='yes'?`ไปร่วมงาน ${r.count} ท่าน`:'ขอแสดงความยินดีจากที่ไกล ๆ'}${foodText(r)?`\nอาหาร: ${foodText(r)}`:''}${r.phone?`\nโทร: ${r.phone}`:''}${r.wish?`\nข้อความ: ${r.wish}`:''}`;
+const thanks=(r,saved)=>{
+  done.hidden=false;form.hidden=true;
+  const head=`ขอบคุณค่ะ คุณ${esc(r.name)}`,sub=r.attend==='yes'?'แล้วพบกันในวันงานนะคะ ♡':'ขอบคุณสำหรับความยินดีจากที่ไกล ๆ ค่ะ ♡';
+  done.innerHTML=saved?`<h3>${head}</h3><p>${sub}</p><button class="btn ghost" type="button" id="edit">แก้ไขคำตอบ</button>`
+   :`<h3>${head}</h3><p>ตอนนี้หน้านี้บันทึกคำตอบไม่ได้ รบกวนคัดลอกข้อความด้านล่างแล้วส่งให้บ่าวสาวทาง LINE หรือข้อความ</p><pre id="sumTxt"></pre><button class="btn" type="button" id="cp">คัดลอกข้อความ</button> <button class="btn ghost" type="button" id="edit">กลับไปแก้ไข</button>`;
+  if(!saved){$('sumTxt').textContent=summary(r);$('cp').onclick=async e=>{try{await navigator.clipboard.writeText(summary(r));e.currentTarget.textContent='คัดลอกแล้ว'}catch{e.currentTarget.textContent='กดค้างที่ข้อความเพื่อคัดลอก'}}}
+  $('edit').onclick=()=>{done.hidden=true;form.hidden=false;$('rName').focus()};
+  done.scrollIntoView({behavior:'smooth',block:'center'});
+};
+const need=(el,msg)=>{el.setCustomValidity(msg);el.reportValidity();el.focus();el.addEventListener('input',()=>el.setCustomValidity(''),{once:true});el.addEventListener('change',()=>el.setCustomValidity(''),{once:true})};
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const name=$('rName').value.trim();
+  if(!name)return need($('rName'),'กรุณากรอกชื่อ');
+  if(yes()&&!$('rCount').value)return need($('rCount'),'กรุณาเลือกจำนวนผู้ร่วมงาน');
+  const r={name,attend:yes()?'yes':'no',count:yes()?+$('rCount').value:0,foods:yes()?foods():[],allergy:yes()&&$('f3').checked?$('rFood').value.trim():'',phone:$('rPhone').value.trim(),wish:$('rWish').value.trim(),at:Date.now()};
+  const btn=$('send');btn.disabled=true;btn.textContent='Sending…';
+  let saved=false;
+  const LS=k=>{try{return localStorage}catch{return null}};
+  if(EVENT.sheetUrl){try{
+    const ls=LS();let gid=ls?.getItem('wn_gid');if(!gid){gid=(crypto.randomUUID?.()||String(Date.now())+Math.random().toString(36).slice(2));ls?.setItem('wn_gid',gid)}
+    const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),15000);
+    const res=await fetch(EVENT.sheetUrl,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({...r,id:gid,hp:$('rHp').value}),signal:ctl.signal});
+    clearTimeout(t);const j=await res.json();saved=!!j.ok;
+    if(saved){try{ls?.setItem('wn_rsvp',JSON.stringify(r))}catch{}loadSheetNotes()}
+  }catch(err){saved=false}}
+  if(!saved)try{if(await Promise.race([ready,new Promise(res=>setTimeout(()=>res(false),10000))])){
+    await db.doc('rsvp/'+uid).set(r);
+    if(r.wish)await db.doc('wishes/'+uid).set({name:r.name,wish:r.wish,at:r.at});else await db.doc('wishes/'+uid).delete().catch(()=>{});
+    saved=true}}catch(err){saved=false}
+  btn.disabled=false;btn.innerHTML='Send RSVP <span aria-hidden="true">→</span>';
+  thanks(r,saved);
+});
+
+// love notes + summary for the couple
+const heart='<svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg>';
+const prefill=d=>{$('rName').value=d.name||'';(d.attend==='no'?$('aN'):$('aY')).checked=true;$('rCount').value=d.count?String(d.count):'';
+  ['f0','f1','f2','f3'].forEach(id=>$(id).checked=(d.foods||[]).includes($(id).value));$('rFood').value=d.allergy||'';$('rPhone').value=d.phone||'';$('rWish').value=d.wish||'';sync();
+  $('send').innerHTML='Update RSVP <span aria-hidden="true">→</span>';$('formNote').textContent='ท่านเคยตอบรับไว้แล้ว แก้ไขแล้วกดอัปเดตได้เลย'};
+let sheetNotes=false;
+const renderNotes=list=>{$('wallEmpty').hidden=list.length>0;
+  $('wall').innerHTML=list.map(w=>`<figure class="lnote" style="margin:0">${heart}<div><p>${esc(w.wish)}</p><b>— ${esc(w.name)}</b></div></figure>`).join('')};
+async function loadSheetNotes(){if(!EVENT.sheetUrl)return;try{const res=await fetch(EVENT.sheetUrl);const j=await res.json();if(Array.isArray(j.wishes)){sheetNotes=true;renderNotes(j.wishes)}}catch{}}
+if(EVENT.sheetUrl){try{const d=JSON.parse(localStorage.getItem('wn_rsvp')||'null');if(d)prefill(d)}catch{}loadSheetNotes()}
+ready.then(ok=>{
+  if(!db)return;
+  if(ok&&!EVENT.sheetUrl)db.doc('rsvp/'+uid).get().then(s=>{if(s.exists)prefill(s.data())}).catch(()=>{});
+  db.collection('wishes').orderBy('at','desc').limit(80).onSnapshot(q=>{if(sheetNotes)return;renderNotes(q.docs.map(d=>d.data()))},()=>{});
+  db.collection('rsvp').orderBy('at','desc').onSnapshot(q=>{
+    if(!q.docs.some(d=>d.id!==uid))return;const rs=q.docs.map(d=>d.data());
+    $('admin').hidden=false;
+    const y=rs.filter(r=>r.attend==='yes'),guests=y.reduce((a,r)=>a+(+r.count||0),0);
+    $('stats').innerHTML=[[rs.length,'ตอบกลับทั้งหมด'],[y.length,'ไปร่วมงาน'],[guests,'จำนวนแขกรวม'],[rs.length-y.length,'ยินดีจากที่ไกล']].map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('');
+    const dt=t=>t?new Date(t).toLocaleDateString('th-TH',{day:'numeric',month:'short'}):'';
+    $('rows').innerHTML=rs.map(r=>`<tr><td>${esc(r.name)}</td><td>${r.attend==='yes'?'มา':'ไม่มา'}</td><td>${r.attend==='yes'?esc(r.count):''}</td><td>${esc(foodText(r))}</td><td>${esc(r.phone)}</td><td>${dt(r.at)}</td></tr>`).join('');
+    $('copyList').onclick=async e=>{const txt=['ชื่อ\tมา\tจำนวน\tอาหาร\tเบอร์โทร\tข้อความ',...rs.map(r=>[r.name,r.attend==='yes'?'มา':'ไม่มา',r.count,foodText(r),r.phone,r.wish].map(v=>String(v??'').replace(/\s+/g,' ')).join('\t'))].join('\n');
+      try{await navigator.clipboard.writeText(txt);e.currentTarget.textContent='คัดลอกแล้ว วางใน Sheets ได้เลย'}catch{e.currentTarget.textContent='คัดลอกไม่ได้'}};
+  },()=>{});
+});
+// reveal on scroll
+if(!reduce&&'IntersectionObserver' in window){
+  const SEL='.sec h2,.sec .sub,.quote,.pola figure,.big,.sched li,.day .pic,.sw,.dress h3,.dress p.t,.strip img,.venue,.rsvp .lead,.rsvp .side img,#form,.collage button,.trip img,.hosts,.inv-t,.pair,.inv-d,.cd,.cal,.sorry,.mono2,.married .in,.thanks .in,.notes .ty,.more,.gstage,.gift .lead,.ginfo';
+  document.documentElement.classList.add('anim');
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('shown');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px',threshold:.06});
+  const mark=root=>root.querySelectorAll(SEL).forEach(el=>{if(el.classList.contains('rv'))return;el.classList.add('rv');
+    const sib=[...el.parentElement.children].filter(c=>c.matches(SEL));el.style.transitionDelay=Math.min(sib.indexOf(el),5)*90+'ms';io.observe(el)});
+  window.revealMark=mark;mark(document);
+}
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
