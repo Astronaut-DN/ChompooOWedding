@@ -613,7 +613,7 @@ const ICO={
   bowl:'<path d="M5 16h22a11 10 0 0 1-22 0z"/><path d="M10 16c0-4 2.7-6.5 6-6.5s6 2.5 6 6.5"/><path d="M14.5 9.5h3M12 28h8"/>',
   dine:'<circle cx="16" cy="17" r="7"/><circle cx="16" cy="17" r="4"/><path d="M5 7v5a2 2 0 0 0 2 2v12M7 7v5M9 7v5a2 2 0 0 1-2 2"/><path d="M26 26V16"/><ellipse cx="26" cy="11" rx="2.2" ry="4"/>'
 };
-const SCHED=[["khan","แห่ขันหมาก","09.09 น."],["bowl","พิธีสงฆ์","10.30 น."],["dine","ร่วมรับประทานอาหาร","17.00 น. เป็นต้นไป"]];
+const SCHED=[["khan","แห่ขันหมาก","09.09 น."],["bowl","พิธีสงฆ์","10.30 น."],["dine","ร่วมรับประทานอาหาร","12.00 น. เป็นต้นไป"]];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 
@@ -628,7 +628,7 @@ const WED=new Date('2027-01-17T09:09:00+07:00').getTime(),cdEl=$('cd');
 const cdTick=()=>{const s=Math.floor((WED-Date.now())/1000);if(s<=0){cdEl.hidden=true;return false}
   cdEl.hidden=false;cdEl.innerHTML=[[s/86400|0,'วัน'],[s%86400/3600|0,'ชั่วโมง'],[s%3600/60|0,'นาที'],[s%60,'วินาที']].map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('');return true};
 if(cdTick())setInterval(cdTick,1000);
-$('calBtn').href='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:'งานแต่งงาน วิภาวี & นราธิป',dates:'20270117T090900/20270117T210000',ctz:'Asia/Bangkok',details:'แห่ขันหมาก 09.09 น. · พิธีสงฆ์ 10.30 น. · ร่วมรับประทานอาหาร 17.00 น. เป็นต้นไป\nแผนที่: '+EVENT.mapUrl,location:EVENT.venue+' '+EVENT.address+' '+EVENT.near}).toString();
+$('calBtn').href='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:'งานแต่งงาน วิภาวี & นราธิป',dates:'20270117T090900/20270117T150000',ctz:'Asia/Bangkok',details:'แห่ขันหมาก 09.09 น. · พิธีสงฆ์ 10.30 น. · ร่วมรับประทานอาหาร 12.00 น. เป็นต้นไป\nแผนที่: '+EVENT.mapUrl,location:EVENT.venue+' '+EVENT.address+' '+EVENT.near}).toString();
 
 // nav
 const nav=$('nav'),menu=$('menu');
